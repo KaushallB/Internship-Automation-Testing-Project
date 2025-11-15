@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Pytest cache
+.pytest_cache/
+
+# Screenshots
+*.png
+
+# Python bytecode
+__pycache__/
+*.pyc
